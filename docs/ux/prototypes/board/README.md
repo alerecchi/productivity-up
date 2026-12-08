@@ -24,6 +24,6 @@ Run the app in development and go to `/board?variant=<key>`. Production builds i
 2. In `src/routes/_authenticated/board.tsx`, remove the `// PROTOTYPE` lazy import, `validateSearch` and the `variant` branch in `RouteComponent`.
 3. Delete this folder, `docs/ux/prototypes/board/`.
 4. Remove `@dnd-kit/helpers` from `package.json` unless the final board uses it.
-5. Remove `motion` from `package.json` unless the final implementation uses it.
+5. Keep `motion`: the design guide adopts it (see Motion in `docs/DESIGN.md`).
 6. Delete these shadcn components unless the final implementation uses them: `dropdown-menu`, `kbd`, `progress`, `tooltip` (in `src/features/shared/components/ui/`).
 7. Run `pnpm install`, `pnpm typecheck` and `pnpm lint`.
